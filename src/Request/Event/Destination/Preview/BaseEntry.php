@@ -18,9 +18,9 @@ use MagicSunday\XmlSerializable;
  * In the email attribute, contains the email address with which an entry in Universal Messenger can be
  * uniquely identified to personalize the preview.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
- * @license Netresearch https://www.netresearch.de
- * @link    https://www.netresearch.de/
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
+ * @license Lufox https://www.lufox.de/
+ * @link    https://www.lufox.de/
  */
 class BaseEntry implements XmlSerializable
 {

@@ -28,9 +28,9 @@ use function is_array;
  *
  * On request errors, throw an HTTP exception with a message extracted from response.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
- * @license Netresearch https://www.netresearch.de
- * @link    https://www.netresearch.de
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
+ * @license Lufox https://www.lufox.de/
+ * @link    https://www.lufox.de/
  */
 final class ErrorPlugin implements Plugin
 {

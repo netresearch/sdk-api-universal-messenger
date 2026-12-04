@@ -20,9 +20,9 @@ use PHPStan\Rules\Properties\ReadWritePropertiesExtension;
  *
  * See https://phpstan.org/developing-extensions/always-read-written-properties
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
- * @license Netresearch https://www.netresearch.de
- * @link    https://www.netresearch.de
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
+ * @license Lufox https://www.lufox.de/
+ * @link    https://www.lufox.de/
  */
 class PropertiesExtension implements ReadWritePropertiesExtension
 {

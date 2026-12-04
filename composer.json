@@ -6,13 +6,13 @@
     "authors": [
         {
             "name": "Rico Sonntag",
-            "email": "rico.sonntag@netresearch.de",
+            "email": "rico.sonntag@lufox.de",
             "role": "Developer",
-            "homepage": "https://www.netresearch.de/"
+            "homepage": "https://www.lufox.de/"
         }
     ],
     "support": {
-        "issues": "https://github.com/netresearch/sdk-api-universal-messenger"
+        "issues": "https://github.com/lufox-digital/sdk-api-universal-messenger"
     },
     "config": {
         "bin-dir": ".build/bin",

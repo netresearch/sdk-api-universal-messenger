@@ -23,9 +23,9 @@ use MagicSunday\XmlSerializable;
  * If this attribute is not specified, the stylesheet file is downloaded from the address specified by
  * the baseUrl attribute of the email element.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
- * @license Netresearch https://www.netresearch.de
- * @link    https://www.netresearch.de/
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
+ * @license Lufox https://www.lufox.de/
+ * @link    https://www.lufox.de/
  */
 class HtmlText implements XmlSerializable
 {

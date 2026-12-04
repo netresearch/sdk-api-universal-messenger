@@ -18,9 +18,9 @@ use Netresearch\Sdk\UniversalMessenger\Request\Event\Destination\Preview\BaseEnt
 /**
  * The preview service.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
- * @license Netresearch https://www.netresearch.de
- * @link    https://www.netresearch.de/
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
+ * @license Lufox https://www.lufox.de/
+ * @link    https://www.lufox.de/
  */
 class Preview implements XmlSerializable
 {

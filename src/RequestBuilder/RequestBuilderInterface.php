@@ -19,9 +19,9 @@ use Netresearch\Sdk\UniversalMessenger\Request\RequestInterface;
  * builder objects. Each request builder must provide methods to quickly and easily set the data
  * required for the respective request without having to know the underlying API structure.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
- * @license Netresearch https://www.netresearch.de
- * @link    https://www.netresearch.de
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
+ * @license Lufox https://www.lufox.de/
+ * @link    https://www.lufox.de/
  *
  * @api
  */

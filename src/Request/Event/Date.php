@@ -19,9 +19,9 @@ use MagicSunday\XmlSerializable;
  * The date element allows you to specify a sending time for the newsletter and is optional.
  * If this element is not specified, the newsletter will be sent immediately.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
- * @license Netresearch https://www.netresearch.de
- * @link    https://www.netresearch.de/
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
+ * @license Lufox https://www.lufox.de/
+ * @link    https://www.lufox.de/
  */
 class Date implements XmlSerializable
 {

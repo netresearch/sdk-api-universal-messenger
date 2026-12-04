@@ -19,9 +19,9 @@ use Netresearch\Sdk\UniversalMessenger\Request\Event\Data\Email;
  * The data element encloses the entire area with the description of the content
  * that is to be sent in the newsletter.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
- * @license Netresearch https://www.netresearch.de
- * @link    https://www.netresearch.de/
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
+ * @license Lufox https://www.lufox.de/
+ * @link    https://www.lufox.de/
  */
 class Data implements XmlSerializable
 {

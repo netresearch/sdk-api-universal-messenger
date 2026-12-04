@@ -1,6 +1,6 @@
-[![Latest version](https://img.shields.io/github/v/release/netresearch/sdk-api-universal-messenger?sort=semver)](https://github.com/netresearch/sdk-api-universal-messenger/releases/latest)
-[![License](https://img.shields.io/github/license/netresearch/sdk-api-universal-messenger)](https://github.com/netresearch/sdk-api-universal-messenger/blob/main/LICENSE)
-[![CI](https://github.com/netresearch/sdk-api-universal-messenger/actions/workflows/ci.yml/badge.svg)](https://github.com/netresearch/sdk-api-universal-messenger/actions/workflows/ci.yml)
+[![Latest version](https://img.shields.io/github/v/release/lufox-digital/sdk-api-universal-messenger?sort=semver)](https://github.com/lufox-digital/sdk-api-universal-messenger/releases/latest)
+[![License](https://img.shields.io/github/license/lufox-digital/sdk-api-universal-messenger)](https://github.com/lufox-digital/sdk-api-universal-messenger/blob/main/LICENSE)
+[![CI](https://github.com/lufox-digital/sdk-api-universal-messenger/actions/workflows/ci.yml/badge.svg)](https://github.com/lufox-digital/sdk-api-universal-messenger/actions/workflows/ci.yml)
 
 
 # Universal Messenger API

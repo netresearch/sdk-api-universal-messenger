@@ -33,9 +33,9 @@ use Throwable;
  * An abstract class for each API endpoint, containing the methods, which performs
  * the actual request/response handling.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
- * @license Netresearch https://www.netresearch.de
- * @link    https://www.netresearch.de
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
+ * @license Lufox https://www.lufox.de/
+ * @link    https://www.lufox.de/
  *
  * @api
  *

@@ -20,9 +20,9 @@ use Netresearch\Sdk\UniversalMessenger\Request\Event\Destination\Preview;
  * channels and a query are specified as the target, then the newsletter will be sent to the recipients who
  * are included in one of the channels and for whom the query also applies.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
- * @license Netresearch https://www.netresearch.de
- * @link    https://www.netresearch.de/
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
+ * @license Lufox https://www.lufox.de/
+ * @link    https://www.lufox.de/
  */
 class Destination implements XmlSerializable
 {

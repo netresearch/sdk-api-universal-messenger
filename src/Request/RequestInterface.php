@@ -16,9 +16,9 @@ use MagicSunday\XmlSerializable;
 /**
  * The request interface.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
- * @license Netresearch https://www.netresearch.de
- * @link    https://www.netresearch.de
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
+ * @license Lufox https://www.lufox.de/
+ * @link    https://www.lufox.de/
  */
 interface RequestInterface extends XmlSerializable
 {

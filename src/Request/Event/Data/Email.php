@@ -20,9 +20,9 @@ use Netresearch\Sdk\UniversalMessenger\Request\Event\Data\Email\PlainText;
 /**
  * The email element encloses the description of the email that is to be sent as a newsletter.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
- * @license Netresearch https://www.netresearch.de
- * @link    https://www.netresearch.de/
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
+ * @license Lufox https://www.lufox.de/
+ * @link    https://www.lufox.de/
  */
 class Email implements XmlSerializable
 {

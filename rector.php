@@ -36,12 +36,16 @@ return static function (RectorConfig $rectorConfig): void {
     $rectorConfig->disableParallel();
 
     // Define what rule sets will be applied
+    //
+    // SetList::EARLY_RETURN and SetList::INSTANCEOF are absent: Rector
+    // deprecated both sets, their set files register no rules since Rector
+    // 2.6.5 (their rules moved into the code quality, type declaration and
+    // dead code sets below), and with Rector 2.9.3 the config stops with
+    // "Undefined constant Rector\Set\ValueObject\SetList::EARLY_RETURN".
     $rectorConfig->sets([
         SetList::CODE_QUALITY,
         SetList::CODING_STYLE,
         SetList::DEAD_CODE,
-        SetList::EARLY_RETURN,
-        SetList::INSTANCEOF,
         SetList::PRIVATIZATION,
         SetList::TYPE_DECLARATION,
 

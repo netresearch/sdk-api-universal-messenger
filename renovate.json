@@ -10,7 +10,7 @@
     {
       "description": "Do not pin org-internal reusable workflows (use @main)",
       "matchManagers": ["github-actions"],
-      "matchPackageNames": ["netresearch/**", "lufox-digital/**"],
+      "matchPackageNames": ["lufox-digital/**"],
       "pinDigests": false
     }
   ],

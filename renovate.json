@@ -1,7 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
-    "github>netresearch/renovate-config",
+    "github>lufox-digital/renovate-config",
     "helpers:pinGitHubActionDigests",
     ":automergeMinor",
     ":automergePatch"
@@ -10,7 +10,7 @@
     {
       "description": "Do not pin org-internal reusable workflows (use @main)",
       "matchManagers": ["github-actions"],
-      "matchPackageNames": ["netresearch/**"],
+      "matchPackageNames": ["lufox-digital/**"],
       "pinDigests": false
     }
   ],

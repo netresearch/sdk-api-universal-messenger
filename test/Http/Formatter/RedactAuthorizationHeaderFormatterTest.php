@@ -20,9 +20,9 @@ use PHPUnit\Framework\TestCase;
 /**
  * Tests for the RedactAuthorizationHeaderFormatter.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license Netresearch https://www.netresearch.de
- * @link    https://www.netresearch.de
+ * @link    https://www.lufox.de
  */
 class RedactAuthorizationHeaderFormatterTest extends TestCase
 {

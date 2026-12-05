@@ -29,9 +29,9 @@ use PHPUnit\Framework\Attributes\Test;
  *
  * Tests the mapping of the JSON response to the proper models.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license Netresearch https://www.netresearch.de
- * @link    https://www.netresearch.de
+ * @link    https://www.lufox.de
  */
 class NewsletterTest extends TestCase
 {
